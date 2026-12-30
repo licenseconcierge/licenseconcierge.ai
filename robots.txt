@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /signup
+
+Host: https://licenseconcierge.ai
+Sitemap: https://licenseconcierge.ai/sitemap.xml

@@ -1,0 +1,40 @@
+# License Concierge
+
+> Multi-state pharmacy license tracking and compliance packet software for pharmacies licensed in more than one state. Enter licenses or an NPI, confirm verified public records, and get automated renewal reminders at 90, 60, and 30 days. Free during early access.
+
+License Concierge helps mail-order, specialty, compounding, long-term-care, infusion, telehealth-serving, and multi-state independent pharmacies track state pharmacy licenses, nonresident permits, PIC and staff licenses, DEA registrations, state controlled substance registrations, NPIs, inspections, insurance certificates, and accreditations in one state-by-state dashboard.
+
+All guides on this site are general information, not legal advice. Always confirm current fees, deadlines, and rules with each state board of pharmacy.
+
+## Core Pages
+
+- [Home](https://licenseconcierge.ai/): Product overview, how public lookup and human confirmation work, 90/60/30-day renewal reminders, compliance packets, and FAQ.
+- [Pricing](https://licenseconcierge.ai/pricing): Early access is free; planned paid plans are Starter ($49/month or $490/year for up to 10 tracked licenses) and Standard ($99/month or $990/year for unlimited tracked licenses for one organization, unlimited team members).
+- [App Portal](https://app.licenseconcierge.ai): Start free during early access and manage multi-state pharmacy licenses in one dashboard.
+- [Blog](https://licenseconcierge.ai/blog): Practical guides on multi-state pharmacy license tracking, nonresident renewals, PIC changes, DEA renewals, and credentialing.
+- [Waitlist](https://licenseconcierge.ai/waitlist): Sign up for updates and early access.
+- [Terms of Service](https://licenseconcierge.ai/terms): Site and service terms.
+- [Privacy Policy](https://licenseconcierge.ai/privacy): Privacy and data handling policy.
+
+## Blog Guides
+
+- [Multi-State Pharmacy License Tracking](https://licenseconcierge.ai/blog/multi-state-pharmacy-license-tracking): What to track across states, why spreadsheets miss deadlines, and how to set 90, 60, and 30-day renewal reminders.
+- [Nonresident Pharmacy License Renewal Deadlines by State](https://licenseconcierge.ai/blog/nonresident-pharmacy-license-renewal-by-state): Overview of annual, biennial, and triennial nonresident pharmacy renewal cycles with examples and a tracking checklist.
+- [How to Track Pharmacist, Technician, and PIC License Renewals Across States](https://licenseconcierge.ai/blog/tracking-pharmacist-technician-pic-license-renewals): Managing individual pharmacist, pharmacy technician, and PIC renewals across multiple boards.
+- [How to Track DEA Registration Renewals for Pharmacies](https://licenseconcierge.ai/blog/tracking-dea-registration-renewals-for-pharmacies): Three-year Form 224a DEA renewal cycle, windows, reminders, fees, and grace periods.
+- [PIC Change Requirements Across States](https://licenseconcierge.ai/blog/pharmacist-in-charge-change-requirements): Deadlines and reporting workflows when a Pharmacist-in-Charge changes across multiple states.
+- [Telehealth Partner Pharmacy Credentialing Documents](https://licenseconcierge.ai/blog/telehealth-partner-pharmacy-credentialing-documents): Licenses, DEA registrations, inspections, and insurance documents telehealth partners commonly request.
+
+## Nonresident Pharmacy Permit State Guides (Live)
+
+- [All state guides](https://licenseconcierge.ai/states/): Directory of nonresident pharmacy permit guides by state.
+- [California Nonresident Pharmacy Permit](https://licenseconcierge.ai/states/california-nonresident-pharmacy-permit): Fees ($2,427 initial, $1,040 annual renewal), 60-day cancellation rule, PIC rules, and separate sterile compounding license.
+- [Texas Nonresident Pharmacy Permit](https://licenseconcierge.ai/states/texas-nonresident-pharmacy-permit): Class E and Class E-S fees ($583 initial, $580 biennial renewal), approved-vendor sterile inspections, stop-ship rule, and 90-day permanent expiration.
+- [Florida Nonresident Pharmacy Permit](https://licenseconcierge.ai/states/florida-nonresident-pharmacy-permit): Fees ($255 initial and biennial renewal), Feb 28 odd-year deadline, HB 975 electronic fingerprinting, and sterile compounding permit rules.
+- [New York Nonresident Pharmacy Permit](https://licenseconcierge.ai/states/new-york-nonresident-pharmacy-permit): Fees ($345 initial, $260 triennial renewal), 600-Rx isolated transaction exemption, and NY registered agent requirement.
+- [Pennsylvania Nonresident Pharmacy Permit](https://licenseconcierge.ai/states/pennsylvania-nonresident-pharmacy-permit): PALS online filing, August 31 odd-year expiration, no late renewals permitted, and 30-day discipline reporting.
+- [Illinois Nonresident Pharmacy Permit](https://licenseconcierge.ai/states/illinois-nonresident-pharmacy-permit): $600 initial fee, March 31 even-year renewal, and the January 1, 2026 Illinois-licensed PIC requirement.
+- [Ohio Nonresident Pharmacy Permit](https://licenseconcierge.ai/states/ohio-nonresident-pharmacy-permit): $500 consolidated TDDD fee (effective September 30, 2025), March 31 odd-year expiration, and Ohio-licensed Responsible Person rule for compounding.
+- [Georgia Nonresident Pharmacy Permit](https://licenseconcierge.ai/states/georgia-nonresident-pharmacy-permit): Fees ($1,000 initial, $750 biennial renewal, $2,000 late fee), June 30 odd-year expiration, and 2-year compounding inspection rule.
+- [North Carolina Nonresident Pharmacy Permit](https://licenseconcierge.ai/states/north-carolina-nonresident-pharmacy-permit): $500 application fee, $200 annual renewal (Nov 1-Dec 31, March 1 grace period), 12-month inspection rule, and PM Education video.
+- [Michigan Nonresident Pharmacy Permit](https://licenseconcierge.ai/states/michigan-nonresident-pharmacy-permit): Fees ($178.50 initial, $102 biennial renewal), MiPLUS 90-day renewal window, 60-day grace period, CBC rules, and 18-month sterile compounding inspection requirement.

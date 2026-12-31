@@ -6,6 +6,8 @@ License Concierge helps mail-order, specialty, compounding, long-term-care, infu
 
 All guides on this site are general information, not legal advice. Always confirm current fees, deadlines, and rules with each state board of pharmacy.
 
+Last verified: December 30, 2026.
+
 ## Core Pages
 
 - [Home](https://licenseconcierge.ai/): Product overview, how public lookup and human confirmation work, 90/60/30-day renewal reminders, compliance packets, and FAQ.
